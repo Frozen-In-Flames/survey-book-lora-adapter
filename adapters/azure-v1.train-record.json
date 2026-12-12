@@ -1,0 +1,22 @@
+{
+ "dataset": "dataset/v1",
+ "selected_sequences": 46,
+ "selected_tokens": 37498,
+ "selection_policy": "character record; gender/cast failsafe gates (gendergate, castgate, spousegate, kinshipgate, metagate); memoir and devotional pack renders; DEFECTS.md head (<=4096 tokens); SFT pages q001-q003 of each eligible book",
+ "epochs": 1,
+ "optimizer_steps": 46,
+ "lr": 0.0001,
+ "init_adapter": null,
+ "trunk": {
+  "tokens": 37498,
+  "seconds": 0,
+  "cached": true
+ },
+ "train_seconds": 33581.32673120499,
+ "total_seconds": 33594.83514523506,
+ "loss_first": 6.404694886268175,
+ "loss_last": 4.771679084904616,
+ "loss_mean_first10": 6.260012242037076,
+ "loss_mean_last10": 5.2678076407501155,
+ "adapter": "adapters/v1.pt"
+}

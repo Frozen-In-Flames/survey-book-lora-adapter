@@ -1,0 +1,256 @@
+{
+ "dataset_version": "v1",
+ "base_model": "models/qwen2.5-3b-instruct-q4_k_m.gguf (in survey-to-book)",
+ "sources": [
+  {
+   "category": "edition",
+   "book": "The Porch Light",
+   "version": "v0.1.0",
+   "genre": "memoir",
+   "commit": "c871b4b20f73af29009199521c56fbb78fafb943",
+   "eligibility_basis": "corpus.json training_eligible=true; status=current; gate_failures empty",
+   "manuscript_sha256": "a1333a2b82b20ae2094d7ceaa07c3727796a524632911c74f8cf7d5247c9bdc8",
+   "manuscript_chars": 218624,
+   "corpus_words": 38261,
+   "sft_pairs": 100,
+   "sft_skipped_no_answer_or_question": 0
+  },
+  {
+   "category": "edition",
+   "book": "The Cold Room",
+   "version": "v0.2.1",
+   "genre": "biography",
+   "commit": "e698521962a99223b80ce2c64c9a33a98f56f695",
+   "eligibility_basis": "corpus.json training_eligible=true; status=current; gate_failures empty",
+   "manuscript_sha256": "521b4b097d899c70a6142dd220490497932b53495a37ed34ba1201b9331cde98",
+   "manuscript_chars": 196374,
+   "corpus_words": 30356,
+   "sft_pairs": 100,
+   "sft_skipped_no_answer_or_question": 0
+  },
+  {
+   "category": "edition",
+   "book": "The Keeping Book",
+   "version": "v0.3.1",
+   "genre": "family history",
+   "commit": "8519a8c3612d1894755c84385e31d49ddb4720ab",
+   "eligibility_basis": "corpus.json training_eligible=true; status=current; gate_failures empty",
+   "manuscript_sha256": "01496a9443fa350c6de4e4c1b9a1e701dbd27e342628531aa6f6247f5f5a43ff",
+   "manuscript_chars": 176250,
+   "corpus_words": 29037,
+   "sft_pairs": 100,
+   "sft_skipped_no_answer_or_question": 0
+  },
+  {
+   "category": "edition",
+   "book": "The Keeping Table",
+   "version": "v0.4.0",
+   "genre": "cookbook",
+   "commit": "5b754928bee9835669de6ddb2082d478d05cdf6d",
+   "eligibility_basis": "corpus.json training_eligible=true; status=current; gate_failures empty",
+   "manuscript_sha256": "e4fb63486b001006b1fbb926a111aca4b188d9ddc946fcd00d15f54363daee1a",
+   "manuscript_chars": 184888,
+   "corpus_words": 30488,
+   "sft_pairs": 100,
+   "sft_skipped_no_answer_or_question": 0
+  },
+  {
+   "category": "pack",
+   "file": "packs/memoir.json",
+   "genre": "memoir",
+   "version": "1.1.0",
+   "eligibility_basis": "genre framework/method source (packs/)",
+   "sha256": "9b7b3c2de6f6ee5a8259276ebbda634a0d414652a9b8ee23e441927d9da28366",
+   "chars": 18093
+  },
+  {
+   "category": "pack",
+   "file": "packs/biography.json",
+   "genre": "biography",
+   "version": "1.0.0",
+   "eligibility_basis": "genre framework/method source (packs/)",
+   "sha256": "c51ab3e62a9d50552683722efc2039108c704a661fe3fb844d7122478c920461",
+   "chars": 20814
+  },
+  {
+   "category": "pack",
+   "file": "packs/family-history.json",
+   "genre": "family-history",
+   "version": "1.0.0",
+   "eligibility_basis": "genre framework/method source (packs/)",
+   "sha256": "8624b28b426b3a878075d780f7ead5405697d6332ca90973fa185742ea63cb3b",
+   "chars": 26453
+  },
+  {
+   "category": "pack",
+   "file": "packs/cookbook.json",
+   "genre": "cookbook",
+   "version": "1.0.0",
+   "eligibility_basis": "genre framework/method source (packs/)",
+   "sha256": "56f843374d1336dbf1fcd1f8447ca48c4c5e44225311d17c7efbda0c067a9609",
+   "chars": 32304
+  },
+  {
+   "category": "pack",
+   "file": "packs/short-story-collection.json",
+   "genre": "short-story-collection",
+   "version": "1.0.0",
+   "eligibility_basis": "genre framework/method source (packs/)",
+   "sha256": "ca1ce706c25a430fbad2b19cf743b1803fe50bc6a0c136bbb88c4327eddd955c",
+   "chars": 33233
+  },
+  {
+   "category": "pack",
+   "file": "packs/devotional.json",
+   "genre": "devotional",
+   "version": "1.1.0",
+   "eligibility_basis": "genre framework/method source (packs/)",
+   "sha256": "d9fcd0eaac44e7d434ffe2df3f4857f157d26a7a327eb808adca093aa1b1e6fd",
+   "chars": 32671
+  },
+  {
+   "category": "survey",
+   "file": "demo/memoir-demo-answers.json",
+   "eligibility_basis": "survey framework source (demo answers / character record)",
+   "sha256": "26a9cbabcf40c0e40da22da350df327a714d095d9bb7b391d317dbdf7d08a9ee",
+   "chars": 37377
+  },
+  {
+   "category": "survey",
+   "file": "demo/biography-demo-answers.json",
+   "eligibility_basis": "survey framework source (demo answers / character record)",
+   "sha256": "949610b110fcd46d397d182c0e032727da3e410a0dd63ff682a82675e0e3fe60",
+   "chars": 47982
+  },
+  {
+   "category": "survey",
+   "file": "demo/family-history-demo-answers.json",
+   "eligibility_basis": "survey framework source (demo answers / character record)",
+   "sha256": "e819115d5af5a52dfd437965387bb166bf09c6c089683d231088df92aaf4649a",
+   "chars": 62006
+  },
+  {
+   "category": "survey",
+   "file": "demo/cookbook-demo-answers.json",
+   "eligibility_basis": "survey framework source (demo answers / character record)",
+   "sha256": "17f84f146c40f6af61c484e5be39d0b721ed3a17b7a6ce91c1ea6707ed95e8e8",
+   "chars": 67077
+  },
+  {
+   "category": "survey",
+   "file": "demo/short-story-collection-demo-answers.json",
+   "eligibility_basis": "survey framework source (demo answers / character record)",
+   "sha256": "d562b3471f2e7ecd3bea6e5eaa76575e6b7524a82248bf1b38f5dd1dd507d9dd",
+   "chars": 94029
+  },
+  {
+   "category": "survey",
+   "file": "demo/devotional-demo-answers.json",
+   "eligibility_basis": "survey framework source (demo answers / character record)",
+   "sha256": "ad4500fa6d83bc71154bfa8b7225e191062adf0d3ce1429ca95ead0cfe3af1e2",
+   "chars": 76682
+  },
+  {
+   "category": "survey",
+   "file": "demo/frozen-in-flames-character.json",
+   "eligibility_basis": "survey framework source (demo answers / character record)",
+   "sha256": "4520b8700423ef3f1a0d69e86046d6483a1dfac771ce8048088838c7c426cbb7",
+   "chars": 10401
+  },
+  {
+   "category": "failsafe",
+   "file": "DEFECTS.md",
+   "eligibility_basis": "failsafe source (defect record / gate / guard / checker)",
+   "sha256": "e50d20ccf090dbc586101deabd7b0335647e11a0ec4eb10eb682ace976552490",
+   "chars": 125360
+  },
+  {
+   "category": "failsafe",
+   "file": "engine/gendergate.py",
+   "eligibility_basis": "failsafe source (defect record / gate / guard / checker)",
+   "sha256": "80f25a596142569c9e1addeb8de80d087fb616031fa52c679ac7f9fcc4884761",
+   "chars": 12147
+  },
+  {
+   "category": "failsafe",
+   "file": "engine/castgate.py",
+   "eligibility_basis": "failsafe source (defect record / gate / guard / checker)",
+   "sha256": "74d5dc0890a18685c7218a95ac72c81556c76c7408abf957bf6a49cd08db6c2b",
+   "chars": 11802
+  },
+  {
+   "category": "failsafe",
+   "file": "engine/spousegate.py",
+   "eligibility_basis": "failsafe source (defect record / gate / guard / checker)",
+   "sha256": "4df3b9cb244a1ab682ae8c35740f4a0cba91c405a60887c40e0a5d4daee2a299",
+   "chars": 5758
+  },
+  {
+   "category": "failsafe",
+   "file": "engine/kinshipgate.py",
+   "eligibility_basis": "failsafe source (defect record / gate / guard / checker)",
+   "sha256": "a36e87bfb28b4d89842fe17c82938e1d7f21db68e8ac7f8c8f3de254e99b50ed",
+   "chars": 6294
+  },
+  {
+   "category": "failsafe",
+   "file": "engine/metagate.py",
+   "eligibility_basis": "failsafe source (defect record / gate / guard / checker)",
+   "sha256": "6d3f96edc52c2a966ce3bbb54c7b778cc9ca1fb1736ed879a0de254f6de3dca2",
+   "chars": 8689
+  },
+  {
+   "category": "failsafe",
+   "file": "engine/duplication.py",
+   "eligibility_basis": "failsafe source (defect record / gate / guard / checker)",
+   "sha256": "896df4df55ef31a5ff060eb5d11e21a28c66b06730eb5e6d199d94e649dc8d95",
+   "chars": 26645
+  },
+  {
+   "category": "failsafe",
+   "file": "engine/continuity.py",
+   "eligibility_basis": "failsafe source (defect record / gate / guard / checker)",
+   "sha256": "3940c165d6fd829c1b562a079e79c67fa65448ab8044931155a08021e8613e24",
+   "chars": 9970
+  }
+ ],
+ "excluded": [
+  {
+   "book": "The Cold Room",
+   "version": "v0.2.0",
+   "slug": "the-cold-room",
+   "reason": "status is 'superseded', not 'current'"
+  },
+  {
+   "book": "The Keeping Book",
+   "version": "v0.3.0",
+   "slug": "the-keeping-book",
+   "reason": "status is 'superseded', not 'current'"
+  },
+  {
+   "book": "The Day Book",
+   "version": "v0.5.0",
+   "slug": "the-day-book",
+   "reason": "gate failures on record: subject-gender audit (DEFECTS.md S7): does not clear at zero; 1 definite and 2 probable subject instances among 458 marker sentences"
+  },
+  {
+   "book": "The Kept Hours",
+   "version": "v0.6.0",
+   "slug": "the-kept-hours",
+   "reason": "status is 'excluded', not 'current'"
+  },
+  {
+   "book": "The Kept Hours",
+   "version": "v0.6.1",
+   "slug": "the-kept-hours",
+   "reason": "gate failures on record: refrain development check (DEFECTS.md V13): 26 recurrences, 25 developed, 5 verbatim anchor copies; failing pages 13, 53, 76, 80, 92, 97"
+  }
+ ],
+ "totals": {
+  "sft_pairs": 400,
+  "plain_docs": 25,
+  "plain_chars": 1542239,
+  "sft_completion_chars": 764876,
+  "sft_prompt_chars": 463802
+ }
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "book": "The Cold Room",
+  "version": "v0.2.0",
+  "slug": "the-cold-room",
+  "reason": "status is 'superseded', not 'current'"
+ },
+ {
+  "book": "The Keeping Book",
+  "version": "v0.3.0",
+  "slug": "the-keeping-book",
+  "reason": "status is 'superseded', not 'current'"
+ },
+ {
+  "book": "The Day Book",
+  "version": "v0.5.0",
+  "slug": "the-day-book",
+  "reason": "gate failures on record: subject-gender audit (DEFECTS.md S7): does not clear at zero; 1 definite and 2 probable subject instances among 458 marker sentences"
+ },
+ {
+  "book": "The Kept Hours",
+  "version": "v0.6.0",
+  "slug": "the-kept-hours",
+  "reason": "status is 'excluded', not 'current'"
+ },
+ {
+  "book": "The Kept Hours",
+  "version": "v0.6.1",
+  "slug": "the-kept-hours",
+  "reason": "gate failures on record: refrain development check (DEFECTS.md V13): 26 recurrences, 25 developed, 5 verbatim anchor copies; failing pages 13, 53, 76, 80, 92, 97"
+ }
+]

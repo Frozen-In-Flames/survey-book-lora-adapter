@@ -1,0 +1,25 @@
+{
+ "base_model": "qwen2.5-3b-instruct-q4_k_m.gguf (dequantized bf16)",
+ "split_layer": 24,
+ "lora_rank": 8,
+ "lora_alpha": 16.0,
+ "trained_projections": [
+  "q",
+  "v",
+  "o"
+ ],
+ "trained_layers": [
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35
+ ]
+}

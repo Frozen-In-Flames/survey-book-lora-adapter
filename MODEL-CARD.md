@@ -1,0 +1,62 @@
+# Model card: Frozen In Flames LLM, six-book checkpoint
+
+## What this is
+
+A LoRA fine-tune of Qwen2.5-3B-Instruct (Apache-2.0) trained only
+on the corpus Aries Hilton's training-data rule allows: corrected
+published editions of the Frozen In Flames book series with no gate
+failures, genre frameworks and methods, survey frameworks, and
+failsafes (gates, guards, checkers, DEFECTS record). The model's
+job: use the genres and surveys to make new books for any
+respondent from their own survey answers. Frozen In Flames is only
+the demonstration respondent.
+
+## Corpus
+
+Six books published; four training-eligible. The Day Book v0.5.0
+(subject-gender audit gate failure) and The Kept Hours v0.6.1
+(refrain development gate failure) are excluded until corrected
+editions clear their gates. Superseded and excluded editions are
+defect evidence only. Full manifest: CORPUS-SIX-BOOK.md and
+dataset-v1/manifest.json (sha256 b079ac00...), excluded.json
+(sha256 314a2d9f...). Dataset v1: 400 SFT pairs, 25 plain
+documents, 749 sequences, 633,364 tokens.
+
+## Method
+
+PyTorch LoRA over GGUF-dequantized weights, frozen trunk with
+cached hidden states, rank 8, alpha 16, q/v/o projections.
+Checkpoint of record: adapters/azure-v1.pt (sha256 aabcbd3b...),
+trained on Azure fif-host, split layer 24, 46 steps, 37,498-token
+selection, loss 6.4047 to 4.7717 (mean first10 6.2600, mean
+last10 5.2678). Phase-2 continued training (187 sequences,
+173,062 tokens, all packs/failsafes/surveys, SFT q001-q006 per
+eligible book) launched Dec 12, 2026; checkpoints every 10 steps
+supersede this adapter as they land and are pulled off Azure
+before the trial expires Dec 22, 2026.
+
+## Evaluation
+
+Held-out prompts, base versus tuned, identical settings; results
+in eval/ when the six-book GGUF quantization completes. Prior
+phase-one eval (step-10 adapter): tuned memoir page tracked
+supplied facts with no invented named people or places where base
+invented; devotional comparable; framework recall no gain. Numbers
+for this checkpoint are reported in the release notes, not
+adjectives.
+
+## Limits
+
+Four of eighteen genres as corrected editions; production-scale
+quality unproven; framework recall weak; Spanish voice and sung
+timbre are voice-track limits, not text limits. Voice link:
+aries-voice-tts offline-v1.0.0 published separately; LLM-to-voice
+glue is scheduled Dec 15-18 in PLAN-DEC22.md.
+
+## Incremental plan
+
+Each remaining book, on publish and gate clearance, appends as a
+new dataset version via fif_llm.append_edition (refuses ineligible
+editions), fine-tunes from the latest checkpoint, evaluates,
+versions by book count, and updates this card. Procedure runs
+without re-asking, per standing authorization.
