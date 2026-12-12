@@ -37,13 +37,28 @@ before the trial expires Dec 22, 2026.
 
 ## Evaluation
 
-Held-out prompts, base versus tuned, identical settings; results
-in eval/ when the six-book GGUF quantization completes. Prior
-phase-one eval (step-10 adapter): tuned memoir page tracked
-supplied facts with no invented named people or places where base
-invented; devotional comparable; framework recall no gain. Numbers
-for this checkpoint are reported in the release notes, not
-adjectives.
+Seven held-out prompts, base versus tuned, identical settings,
+outputs in eval-six-book/. Measured Dec 12, 2026:
+
+- Synthetic respondent, memoir (Ruth Alvarez, El Paso, radios,
+  sister Marta): tuned FAILED, produced demonstration-respondent
+  material (Tulsa, grandfather welding shop) instead of supplied
+  facts. Base also drifted. Any-respondent generalization is not
+  yet proven at this checkpoint; phase-2 SFT selection targets it.
+- Synthetic respondent, gender consistency (same facts): tuned
+  tracked El Paso and radio repair, 4 she/her pronouns, 0 he/him.
+  Base: 1 she/her, 0 he/him.
+- Biography page (female subject): tuned 14 she/her, 0 he/him;
+  base 10 she/her, 0 he/him.
+- Devotional: tuned 63 words, 0 gendered pronouns; base 102 words.
+- Framework recall: no gain; tuned 63 words with 1 meta term,
+  base 55 words with 2. Framework recall remains weak.
+- Cookbook and family history pages: comparable length and
+  pronoun behavior base versus tuned.
+- Merged GGUF sha256 e6a44b76cb97b384ea0d2731d44abe6b0d74cef4244
+  dfbc130c59867b57c6424, 2,104,932,640 bytes, held locally (exceeds
+  release asset limit); adapter is the release asset.
+- Test suite: 11 tests pass.
 
 ## Limits
 
