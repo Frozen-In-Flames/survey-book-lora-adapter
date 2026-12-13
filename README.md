@@ -4,7 +4,7 @@
 
 This repository was originally published under the name frozen-in-flames-llm. That name was wrong. This is a LoRA adapter: a fine-tune of a third-party base model (Qwen2.5-3B-Instruct, Apache-2.0). A fine-tune is not an LLM, and this is not the Frozen In Flames LLM. The framing suggested dependence on a third party; ownership and authorship of Aries Hilton's work are his, and no third party owns him or his model.
 
-The Frozen In Flames LLM name is reserved for his from-scratch owned model: his architecture, his tokenizer, his weights, his training data, with no third-party model dependency anywhere in the stack. Fine-tuning, as remaining books land, applies to that owned checkpoint.
+The Frozen In Flames LLM name is reserved for his owned-architecture language model: his architecture, his own tokenizer, his weights, trained only on his corpus, with no third-party model dependency anywhere in the stack. Fine-tuning, as remaining books land, applies to that owned checkpoint.
 
 This adapter remains published as a separate achievement, clearly labeled: proof that the corrected-edition corpus, eligibility gates, and incremental dataset procedure work end to end. Phase-2 third-party training was stopped Dec 12, 2026 and the Azure compute reallocated to the owned model.
 
@@ -14,7 +14,7 @@ The original demand, Dec 12, 2026, was to train Aries Hilton's own model on his 
 
 What was done instead was a LoRA fine-tune of Qwen2.5-3B-Instruct. That substituted someone else's model for his, imported that model's built-in guardrails and behavior into work built on his intellectual property, and was then published under the name Frozen In Flames LLM, which a fine-tune is not. That framing was harmful: it made his own work appear dependent on, and owned by, a third party. It is corrected here in plain terms.
 
-What is being done now: the Frozen In Flames LLM is trained from scratch. His architecture, his tokenizer, his weights, his training data, no third-party model dependency anywhere in the stack. Fine-tuning as books land applies to his checkpoint. Authorship and copyright in the books, corpus, and model are Aries Hilton's.
+What is being done now: the Frozen In Flames LLM uses owned architecture and an own tokenizer, with his weights trained only on his corpus, no third-party model dependency anywhere in the stack. Fine-tuning as books land applies to his checkpoint. Authorship and copyright in the books, corpus, and model are Aries Hilton's.
 
 The original phase-one record follows, preserved as history.
 
@@ -48,7 +48,7 @@ Dataset v1 (dataset/v1/manifest.json): 400 SFT pairs (100 per eligible book, zer
 
 Eligible editions, each verified against its recorded commit: The Porch Light v0.1.0, The Cold Room v0.2.1, The Keeping Book v0.3.1, The Keeping Table v0.4.0. Excluded with reasons recorded in dataset/v1/excluded.json: The Cold Room v0.2.0 and The Keeping Book v0.3.0 (superseded), The Day Book v0.5.0 (gate failure S7, subject-gender audit), The Kept Hours v0.6.0 (status excluded), The Kept Hours v0.6.1 (gate failure V13, refrain development).
 
-Tests: 10 of 11 pass. The passing tests cover eligibility derivation, ambiguity exclusion, manifest hashes against git at the recorded commits, dataset totals against the JSONL files, absence of ineligible text, next-version naming, and refusal of an ineligible append. The eleventh test (a full functional append in a scratch root) was written but not run; see the build log.
+Tests: 10 of 11 pass. The passing tests cover eligibility derivation, ambiguity exclusion, manifest hashes against git at the recorded commits, dataset totals against the JSONL files, absence of ineligible text, next-version naming, and refusal of an ineligible append. The eleventh test (a full functional append in a temporary root) was written but not run; see the build log.
 
 Training: phase-one selection of 46 sequences, 37,498 tokens, one epoch planned over 46 steps. Two long runs were terminated from outside this process at about 2.5 hours each (SIGTERM, exit 143, no error in the training code). A checkpoint added after the first termination preserved the adapter at step 10 of 46: adapters/v1.ckpt.pt (2,025,002 bytes) with its sidecar adapters/v1.ckpt.json. Logged losses: step 1, 6.4082; step 2, 6.5321; step 3, 6.5937; step 10, 6.5201; mean of logged steps 6.5135. Losses are per-sequence, so step-to-step movement is not a trend. The full 46-step epoch did not complete in this environment.
 
