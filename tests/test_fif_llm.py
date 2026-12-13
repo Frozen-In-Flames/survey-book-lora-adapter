@@ -122,7 +122,7 @@ class TestIncrementalAppend(unittest.TestCase):
             el.require_edition("the-kept-hours", "v0.6.1")
 
     def test_refresh_append_produces_larger_wellformed_version(self):
-        # Full functional run of the append tool in a scratch root:
+        # Full functional run of the append tool in a temporary root:
         # v1 copied in, refresh-framework produces v2 with a manifest,
         # tokenized sequences, and no fewer SFT pairs.
         with tempfile.TemporaryDirectory() as td:
