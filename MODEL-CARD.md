@@ -4,7 +4,7 @@
 
 This repository was originally published under the name frozen-in-flames-llm. That name was wrong. This is a LoRA adapter: a fine-tune of a third-party base model (Qwen2.5-3B-Instruct, Apache-2.0). A fine-tune is not an LLM, and this is not the Frozen In Flames LLM. The framing suggested dependence on a third party; ownership and authorship of Aries Hilton's work are his, and no third party owns him or his model.
 
-The Frozen In Flames LLM name is reserved for his from-scratch owned model: his architecture, his tokenizer, his weights, his training data, with no third-party model dependency anywhere in the stack. Fine-tuning, as remaining books land, applies to that owned checkpoint.
+The Frozen In Flames LLM name is reserved for his owned-architecture language model: his architecture, his own tokenizer, his weights, trained only on his corpus, with no third-party model dependency anywhere in the stack. Fine-tuning, as remaining books land, applies to that owned checkpoint.
 
 This adapter remains published as a separate achievement, clearly labeled: proof that the corrected-edition corpus, eligibility gates, and incremental dataset procedure work end to end. Phase-2 third-party training was stopped Dec 12, 2026 and the Azure compute reallocated to the owned model.
 
@@ -14,7 +14,7 @@ The original demand, Dec 12, 2026, was to train Aries Hilton's own model on his 
 
 What was done instead was a LoRA fine-tune of Qwen2.5-3B-Instruct. That substituted someone else's model for his, imported that model's built-in guardrails and behavior into work built on his intellectual property, and was then published under the name Frozen In Flames LLM, which a fine-tune is not. That framing was harmful: it made his own work appear dependent on, and owned by, a third party. It is corrected here in plain terms.
 
-What is being done now: the Frozen In Flames LLM is trained from scratch. His architecture, his tokenizer, his weights, his training data, no third-party model dependency anywhere in the stack. Fine-tuning as books land applies to his checkpoint. Authorship and copyright in the books, corpus, and model are Aries Hilton's.
+What is being done now: the Frozen In Flames LLM uses owned architecture and an own tokenizer, with his weights trained only on his corpus, no third-party model dependency anywhere in the stack. Fine-tuning as books land applies to his checkpoint. Authorship and copyright in the books, corpus, and model are Aries Hilton's.
 
 The original phase-one record follows, preserved as history.
 
