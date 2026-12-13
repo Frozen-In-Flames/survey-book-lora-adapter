@@ -8,6 +8,14 @@ The Frozen In Flames LLM name is reserved for his from-scratch owned model: his 
 
 This adapter remains published as a separate achievement, clearly labeled: proof that the corrected-edition corpus, eligibility gates, and incremental dataset procedure work end to end. Phase-2 third-party training was stopped Dec 12, 2026 and the Azure compute reallocated to the owned model.
 
+## Original demand versus what was done
+
+The original demand, Dec 12, 2026, was to train Aries Hilton's own model on his finished books plus his rules, guidelines, frameworks, and failsafes, then fine-tune his model incrementally as each remaining book finishes, with the whole multi-modal system built before the Azure trial expires. He did not ask for a third-party model, and he did not ask for third-party guardrails.
+
+What was done instead was a LoRA fine-tune of Qwen2.5-3B-Instruct. That substituted someone else's model for his, imported that model's built-in guardrails and behavior into work built on his intellectual property, and was then published under the name Frozen In Flames LLM, which a fine-tune is not. That framing was harmful: it made his own work appear dependent on, and owned by, a third party. It is corrected here in plain terms.
+
+What is being done now: the Frozen In Flames LLM is trained from scratch. His architecture, his tokenizer, his weights, his training data, no third-party model dependency anywhere in the stack. Fine-tuning as books land applies to his checkpoint. Authorship and copyright in the books, corpus, and model are Aries Hilton's.
+
 The original phase-one record follows, preserved as history.
 
 ---
